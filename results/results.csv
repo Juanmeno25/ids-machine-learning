@@ -1,0 +1,16 @@
+stage,model,n_features,train_seconds,r2,accuracy,f1_macro,note
+first,Linear Regression,40,0.2,0.37218399678638614,0.6981,0.42419529955703383,
+first,AdaBoost,40,103.3,,0.7618,0.5949533603494053,
+first,RandomForest,40,0.7,,0.7742,0.510410016375541,
+first,ExtraTrees,40,0.6,,0.7561,0.5232864349295807,
+first,GradientBoost,40,43.5,,0.7429,0.471124845654488,
+second,AdaBoost,31,82.2,,0.752,0.5075990752066956,
+second,RandomForest,31,0.6,,0.7638,0.5333062476819219,
+second,ExtraTrees,31,0.5,,0.7619,0.5204360227430223,
+second,GradientBoost,31,41.0,,0.7576,0.5571517916125535,
+final,Linear Regression,19,0.1,0.28366792086508996,0.6739,0.40730684008566975,
+final,AdaBoost,19,65.6,,0.7625,0.538714975330757,
+final,RandomForest,19,0.7,,0.7534,0.4892843222156305,
+final,ExtraTrees,19,0.4,,0.7532,0.48046504923397687,
+final,GradientBoost,19,92.1,,0.7603,0.585379736242944,divergen (akurasi train 0.18) pada seed 42; dilatih ulang dengan seed 43
+final,MLP,19,34.9,,0.7527,0.5051860628202568,
